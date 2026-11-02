@@ -13,6 +13,7 @@ Each module has its own folder with `notes/` (lecture notes) and `solutions/` (h
 | 03 | Machine Learning for Classification | [notes](03-classification/notes/ML_Zoomcamp_03_Classification_Notes.pdf) | [homework.ipynb](03-classification/solutions/homework.ipynb) |
 | 04 | Evaluation Metrics for Classification | [notes](04-evaluation/notes/ML_Zoomcamp_04_Evaluation_Notes.pdf) | [homework.ipynb](04-evaluation/solutions/homework.ipynb) |
 | 05 | Deploying Machine Learning Models | [notes](05-deployment/notes/ML_Zoomcamp_05_Deployment_Notes.pdf) | [homework.ipynb](05-deployment/solutions/homework.ipynb) |
+| 06 | Decision Trees and Ensemble Learning | [notes](06-trees/notes/ML_Zoomcamp_06_Trees_Notes.pdf) | [homework.ipynb](06-trees/solutions/homework.ipynb) |
 
 ## Running the notebooks
 
