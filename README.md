@@ -14,6 +14,9 @@ Each module has its own folder with `notes/` (lecture notes) and `solutions/` (h
 | 04 | Evaluation Metrics for Classification | [notes](04-evaluation/notes/ML_Zoomcamp_04_Evaluation_Notes.pdf) | [homework.ipynb](04-evaluation/solutions/homework.ipynb) |
 | 05 | Deploying Machine Learning Models | [notes](05-deployment/notes/ML_Zoomcamp_05_Deployment_Notes.pdf) | [homework.ipynb](05-deployment/solutions/homework.ipynb) |
 | 06 | Decision Trees and Ensemble Learning | [notes](06-trees/notes/ML_Zoomcamp_06_Trees_Notes.pdf) | [homework.ipynb](06-trees/solutions/homework.ipynb) |
+| 08 | Neural Networks and Deep Learning | [notes](08-deep-learning/notes/ML_Zoomcamp_08_Deep_Learning_Notes.pdf) | — |
+| 09 | Serverless Deep Learning | [notes](09-serverless/notes/ML_Zoomcamp_09_Serverless_Notes.pdf) | — |
+| 10 | Kubernetes | [notes](10-kubernetes/notes/ML_Zoomcamp_10_Kubernetes_Notes.pdf) | — |
 
 ## Running the notebooks
 
