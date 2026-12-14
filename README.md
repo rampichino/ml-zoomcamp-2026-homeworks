@@ -16,7 +16,7 @@ Each module has its own folder with `notes/` (lecture notes) and `solutions/` (h
 | 06 | Decision Trees and Ensemble Learning | [notes](06-trees/notes/ML_Zoomcamp_06_Trees_Notes.pdf) | [homework.ipynb](06-trees/solutions/homework.ipynb) |
 | 08 | Neural Networks and Deep Learning | [notes](08-deep-learning/notes/ML_Zoomcamp_08_Deep_Learning_Notes.pdf) | — |
 | 09 | Serverless Deep Learning | [notes](09-serverless/notes/ML_Zoomcamp_09_Serverless_Notes.pdf) | — |
-| 10 | Kubernetes | [notes](10-kubernetes/notes/ML_Zoomcamp_10_Kubernetes_Notes.pdf) | — |
+| 10 | Kubernetes | [notes](10-kubernetes/notes/ML_Zoomcamp_10_Kubernetes_Notes.pdf) | [homework.md](10-kubernetes/solutions/homework.md) |
 
 ## Running the notebooks
 
