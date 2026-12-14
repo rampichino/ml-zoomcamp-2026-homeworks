@@ -4,7 +4,7 @@ My homework solutions for the [Machine Learning Zoomcamp](https://github.com/Dat
 
 ## Structure
 
-Each module has its own folder with `notes/` (lecture notes) and `solutions/` (homework notebook and dataset):
+Each module has its own folder with `notes/` (lecture notes as PDF) and `solutions/` (the homework: a notebook with its dataset, or for the deployment modules, the code and config files used). There is no module 07: that slot in the course is the midterm project.
 
 | Module | Topic | Notes | Solution |
 |--------|-------|-------|----------|
@@ -29,3 +29,16 @@ uv run jupyter notebook
 ```
 
 In VS Code, select `.venv/bin/python` as the notebook kernel.
+
+## Running the Kubernetes homework (module 10)
+
+Module 10 needs [Docker](https://docs.docker.com/get-docker/), [kind](https://kind.sigs.k8s.io/) and [kubectl](https://kubernetes.io/docs/tasks/tools/). The steps, commands and outputs are in [`10-kubernetes/solutions/homework.md`](10-kubernetes/solutions/homework.md). In short:
+
+```bash
+kind create cluster --name mlzoomcamp-2026
+kind load docker-image zoomcamp-model:2026-hw10 --name mlzoomcamp-2026
+kubectl apply -f 10-kubernetes/solutions/
+kubectl port-forward service/subscription 9696:80
+```
+
+The image `zoomcamp-model:2026-hw10` is built from [`05-deployment/solutions/`](05-deployment/solutions/) with `docker build -t zoomcamp-model:2026-hw10 .`. The autoscaler (`hpa.yaml`) also needs metrics-server; see the homework notes. Delete the cluster with `kind delete cluster --name mlzoomcamp-2026`.
